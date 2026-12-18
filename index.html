@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazar Tsyhynka — Junior Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Nazar Tsyhynka</h1>
+    <p class="subtitle">Junior Full Stack Developer · Lviv region, Ukraine</p>
+    <div class="links">
+      <a href="mailto:nazar@sfpc.ukr.education">Email</a>
+      <a href="https://github.com/nazar-oss" target="_blank">GitHub</a>
+      <a href="https://github.com/nazar-oss/course-catalog2" target="_blank">CourseHub Repo</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      Computer Science student at Sambir Pedagogical College named after Ivan Fylypchak
+      and aspiring Junior Full Stack Developer. I build web applications with JavaScript,
+      Node.js, React, PostgreSQL (pgvector), and local LLM integration (Ollama), focusing on
+      clean code, API reliability, and AI security.
+    </p>
+  </section>
+
+  <section>
+    <h2>Featured Project</h2>
+    <div class="project">
+      <div class="project-title">
+        <a href="https://github.com/nazar-oss/course-catalog2" target="_blank">CourseHub — Course and Club Catalog</a>
+      </div>
+      <div class="meta">Node.js · Express · React · PostgreSQL · pgvector · Ollama</div>
+      <ul>
+        <li>Built a full-stack course catalog with AI-generated announcements, RAG search for visitors, and a tool-calling agent that adds new courses.</li>
+        <li>Implemented semantic search using PostgreSQL pgvector and 768-dimensional embeddings (<code>embeddinggemma</code>).</li>
+        <li>Protected AI endpoints with timeouts, retries, HTTP 503 fallbacks, rate limiting (10 req/min, HTTP 429), 1000-character input cap, and prompt-injection filters.</li>
+        <li>Added call logging (<code>logAiCall</code>) and an evaluation endpoint (<code>GET /api/ai/eval</code>), improving AI-1 pass rate from 3/6 to 5/5.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="tag">JavaScript</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Express</span>
+      <span class="tag">React.js</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">pgvector</span>
+      <span class="tag">Ollama / RAG</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Git &amp; GitHub Actions</span>
+      <span class="tag">Vitest</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Sambir Pedagogical College named after Ivan Fylypchak</strong><br>
+    Junior Bachelor in Computer Science (Specialty 122) · Expected 2026</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Nazar Tsyhynka · Built with HTML &amp; CSS, hosted on GitHub Pages.
+  </footer>
+</body>
+</html>
